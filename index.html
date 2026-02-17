@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Electricity Consumption Predictor</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 p-10">
+  <div class="max-w-xl mx-auto bg-white p-6 rounded shadow">
+    <h1 class="text-2xl font-bold mb-4">Electricity Consumption Predictor</h1>
+    <input id="fans" placeholder="Number of Fans" class="border p-2 w-full mb-2">
+    <input id="ac" placeholder="Number of ACs" class="border p-2 w-full mb-2">
+    <input id="lights" placeholder="Number of Lights" class="border p-2 w-full mb-2">
+    <input id="budget" placeholder="Monthly Budget (₹)" class="border p-2 w-full mb-2">
+    <button onclick="predict()" class="bg-blue-500 text-white px-4 py-2 mt-2">Predict</button>
+    <p id="result" class="mt-4 font-semibold"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
